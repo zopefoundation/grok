@@ -444,7 +444,7 @@ and from the dependencies of Grok. This work is not complete yet.
 ================
 
 * Removed IReRaiseException adapter registration for IUnauthorized again in
-  favor of using grokcore.startup's configurable``debug_application_factory``
+  favor of using grokcore.startup's configurable ``debug_application_factory``
   WSGI application factory function.
 
 * Use newer versions of simplejson and pytz.
@@ -671,7 +671,7 @@ Feature changes
 ---------------
 
 * ``GrokTemplate`` sets up the namespaces for the template by calling
-  ``default_namespace() ``on the view component the template is
+  ``default_namespace()`` on the view component the template is
   associated with. As a result, ``ViewletManagers`` and ``Viewlet``
   can now push in the ``viewletmanager`` and ``viewlet`` namespaces
   into the template.
